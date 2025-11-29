@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe - Teleprocesos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3b82f6',
+                        accent: '#60a5fa'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Encabezado -->
+    <header class="bg-primary text-white py-4 px-6 shadow-md">
+        <h1 class="text-2xl font-bold text-center">Teleprocesos</h1>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="max-w-6xl mx-auto py-6 px-4">
+        <!-- Título del tema -->
+        <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+            <h2 class="text-3xl font-bold text-center text-primary">Tecnologías Avanzadas de Interconexión para Teleproceso y Acceso Remoto</h2>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-6">
+            <!-- Panel izquierdo con datos del estudiante -->
+            <div class="lg:w-1/4">
+                <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h3 class="text-xl font-bold text-primary mb-4">Datos del Estudiante</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Nombre:</label>
+                            <div class="mt-1 p-2 bg-gray-100 rounded-md border border-gray-300">
+                                Maria Teresa Vasquez
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Cédula de Identidad:</label>
+                            <div class="mt-1 p-2 bg-gray-100 rounded-md border border-gray-300">
+                               30741772
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Índice interactivo -->
+                <div class="bg-white p-6 rounded-lg shadow-md sticky top-6">
+                    <h3 class="text-xl font-bold text-primary mb-4">Índice</h3>
+                    <nav>
+                        <ul class="space-y-2">
+                            <li><a href="#sdwan" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">🗺️</span> SD-WAN y Selección Dinámica de Path
+                            </a></li>
+                            <li><a href="#sase" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">🛡️</span> SASE: Convergencia de Red y Seguridad
+                            </a></li>
+                            <li><a href="#quic" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">🚀</span> QUIC y el Protocolo Cero-RTT
+                            </a></li>
+                            <li><a href="#zerotrust" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">🔒</span> Zero Trust: Identidad como Perímetro
+                            </a></li>
+                            <li><a href="#ibn" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">🧠</span> Intent-Based Networking (IBN)
+                            </a></li>
+                            <li><a href="#cnf" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">📦</span> Containerized Network Functions (CNF)
+                            </a></li>
+                            <li><a href="#slicing" class="flex items-center text-gray-700 hover:text-primary transition-colors">
+                                <span class="mr-2">📶</span> Network Slicing en 5G
+                            </a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Contenido del informe -->
+            <div class="lg:w-3/4">
+                <!-- Sección 1 -->
+                <section id="sdwan" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🗺️</span> SD-WAN y Selección Dinámica de Path
+                    </h2>
+                    <div class="space-y-4">
+                        <p>SD-WAN (Software-Defined Wide Area Network) transforma las redes de área extensa de una colección de enlaces estáticos a una arquitectura de orquestación inteligente que separa el plano de control (la lógica) del plano de datos (el transporte). Este diseño ofrece una gestión centralizada y una visibilidad profunda que es imposible en las arquitecturas WAN tradicionales.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Selección Dinámica de Path (Dynamic Path Selection)</h3>
+                            <p><strong>Definición:</strong> Es la capacidad fundamental de la arquitectura SD-WAN de evaluar en tiempo real la calidad de servicio (QoS) de múltiples enlaces de red subyacentes (MPLS, Internet de banda ancha, 5G, LTE) y dirigir el tráfico de cada aplicación o flujo de datos por el camino que mejor cumpla con sus requisitos de rendimiento predefinidos (incluyendo latencia, pérdida de paquetes y jitter).</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Asegura la Quality of Experience (QoE) para aplicaciones críticas (como VoIP o escritorios virtuales) al evitar automáticamente los enlaces degradados. Además de la conmutación de path (cambio de ruta), SD-WAN aplica técnicas avanzadas como Duplicación de Paquetes para alta disponibilidad y Forward Error Correction (FEC), donde se envían datos de paridad redundantes para mitigar las pérdidas de paquetes sin necesidad de retransmisión.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 2 -->
+                <section id="sase" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🛡️</span> SASE: Convergencia de Red y Seguridad
+                    </h2>
+                    <div class="space-y-4">
+                        <p>SASE (Secure Access Service Edge) define la arquitectura futura para la entrega de servicios de red y seguridad. Está diseñado específicamente para la era del trabajo distribuido y el acceso a recursos en la nube.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Convergencia de la Nube (Cloud Convergence)</h3>
+                            <p><strong>Definición:</strong> SASE es el modelo que unifica la conectividad de red proporcionada por SD-WAN y las funciones de seguridad de vanguardia basadas en la nube (Cloud Security) en una única plataforma de servicio. Al estar basado en la nube, el perímetro de seguridad se descentraliza del datacenter corporativo y se acerca al usuario o al borde (Edge).</p>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h3 class="text-lg font-bold text-purple-700 mb-2">Servicios Unificados</h3>
+                            <p>Esta plataforma incluye funciones de seguridad críticas como Firewall as a Service (FWaaS), Secure Web Gateway (SWG) para inspección de tráfico web, Cloud Access Security Broker (CASB) para proteger aplicaciones SaaS, y especialmente Zero Trust Network Access (ZTNA).</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Proporciona un perímetro de seguridad coherente y elástico que sigue al usuario y al dispositivo, independientemente de si se conectan desde una sucursal o de forma remota. Esto simplifica drásticamente la gestión y asegura que las políticas de seguridad sean uniformes, independientemente del punto de acceso.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 3 -->
+                <section id="quic" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🚀</span> QUIC y el Protocolo Cero-RTT
+                    </h2>
+                    <div class="space-y-4">
+                        <p>QUIC (Quick UDP Internet Connections) es un protocolo de transporte de próxima generación desarrollado por Google y estandarizado por el IETF, diseñado para mejorar significativamente la velocidad y la fiabilidad de las aplicaciones web sobre UDP en lugar de TCP.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Handshake 0-RTT (Cero Tiempo de Ida y Vuelta)</h3>
+                            <p><strong>Definición:</strong> Es la capacidad de QUIC de establecer una conexión segura TLS 1.3 y enviar datos de aplicación en la primera interacción después de la conexión inicial. En la práctica, esto significa que el cliente (si ya se ha conectado al servidor antes) puede enviar la solicitud HTTP y la clave de cifrado en el mismo paquete.</p>
+                        </div>
+                        
+                        <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                            <h3 class="text-lg font-bold text-yellow-700 mb-2">Contraste con TCP/TLS</h3>
+                            <p>El protocolo TCP/TLS requiere al menos 3 a 5 intercambios de paquetes (RTTs) para completar el handshake (primero el de TCP, luego el de TLS) antes de que se puedan enviar datos de aplicación. QUIC reduce esto a cero RTTs en el caso de sesiones reanudadas. [Image comparing QUIC 0-RTT handshake latency with TCP/TLS 3-way handshake latency]</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Reduce drásticamente la latencia percibida y acelera el inicio de la navegación y las aplicaciones. Además, su arquitectura de multiplexación de streams independientes a nivel de UDP evita el problema de Head-of-Line Blocking inherente a TCP: la pérdida de un paquete en un stream de datos no afecta el procesamiento de los paquetes en otros streams de la misma conexión QUIC.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 4 -->
+                <section id="zerotrust" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🔒</span> Zero Trust: Identidad como Perímetro
+                    </h2>
+                    <div class="space-y-4">
+                        <p>La Arquitectura Zero Trust (ZTA) es el marco de seguridad dominante para el acceso remoto y la protección de infraestructuras modernas. Su filosofía es contraria al modelo de "castillo y foso" tradicional, que confiaba en todo lo que estaba dentro del perímetro de la red.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Nunca Confíes, Siempre Verifica (Never Trust, Always Verify)</h3>
+                            <p><strong>Definición:</strong> Es un modelo de seguridad donde no se otorga confianza implícita a ningún usuario, dispositivo o recurso, incluso si ya está dentro de la red corporativa. Cada solicitud de acceso es estrictamente validada, autenticada y autorizada basada en la identidad del usuario, la salud (postura de seguridad) del dispositivo y el contexto (ubicación, hora del día).</p>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h3 class="text-lg font-bold text-purple-700 mb-2">Microsegmentación y Políticas</h3>
+                            <p>El acceso se concede utilizando el principio del Mínimo Privilegio (Least Privilege), a través de la Microsegmentación. Esto garantiza que los usuarios remotos solo puedan acceder a los recursos específicos que necesitan (por ejemplo, una sola base de datos), limitando de manera efectiva el movimiento lateral de posibles atacantes que hayan comprometido un endpoint. [Image illustrating Zero Trust Microsegmentation where access is restricted to specific resources based on user identity and device health]</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>El perímetro de la red se convierte en la identidad. La ZTA garantiza que el acceso a recursos críticos para el teleproceso esté siempre protegido, independientemente de la ubicación del usuario, minimizando la superficie de ataque.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 5 -->
+                <section id="ibn" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🧠</span> Intent-Based Networking (IBN)
+                    </h2>
+                    <div class="space-y-4">
+                        <p>IBN representa la evolución de la automatización en la gestión de redes, moviéndose de la gestión reactiva basada en comandos a un modelo proactivo basado en la automatización del backend.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Gestión Declarativa de la Red (Declarative Network Management)</h3>
+                            <p><strong>Definición:</strong> En lugar de que el administrador le diga a la red cómo lograr un resultado (por ejemplo, configurando manualmente comandos CLI en miles de dispositivos), el administrador simplemente declara qué resultado se desea (la Intención de Negocio). El sistema IBN (el controlador de red) se encarga de traducir automáticamente esa intención en políticas, implementarlas en toda la infraestructura y verificar continuamente que la red cumpla con el objetivo declarado.</p>
+                        </div>
+                        
+                        <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500">
+                            <h3 class="text-lg font-bold text-indigo-700 mb-2">Ciclo de Vida del IBN</h3>
+                            <p>El ciclo consta de tres fases principales:</p>
+                            <ol class="list-decimal pl-6 mt-2 space-y-2">
+                                <li><strong>Traducción y Activación:</strong> Traducir la intención a políticas de red.</li>
+                                <li><strong>Assurance (Validación Continua):</strong> Monitorear la red en tiempo real para asegurar que la intención se cumpla.</li>
+                                <li><strong>Self-Healing (Auto-reparación):</strong> Detectar desviaciones (fallos o violaciones de políticas) y tomar medidas automáticas para corregirlas.</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Habilita un ciclo de vida automatizado y de auto-reparación de la red. Para el teleproceso, reduce drásticamente la complejidad operativa y asegura que las políticas de acceso remoto crítico (como priorización de tráfico de escritorios virtuales) se mantengan sin intervención manual y se auto-ajusten a las condiciones cambiantes.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 6 -->
+                <section id="cnf" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">📦</span> Containerized Network Functions (CNF)
+                    </h2>
+                    <div class="space-y-4">
+                        <p>CNF es la metodología de despliegue más ágil y eficiente para las funciones de red, representando un paso evolutivo de las Funciones de Red Virtualizadas (VNF) tradicionales que corrían sobre Máquinas Virtuales (VMs).</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Inmutabilidad y Microservicios Ligeros</h3>
+                            <p><strong>Definición:</strong> Es la práctica de empaquetar funciones de red virtualizadas (como un vRouter, vFirewall, o un gateway SD-WAN) dentro de contenedores ligeros (ej. Docker) y orquestarlos utilizando plataformas de código abierto como Kubernetes.</p>
+                        </div>
+                        
+                        <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                            <h3 class="text-lg font-bold text-yellow-700 mb-2">Ventaja sobre VM</h3>
+                            <p>A diferencia de las VMs, que requieren una copia completa del sistema operativo (OS) invitado, los CNFs comparten el kernel del sistema operativo del host. Esto los hace mucho más ligeros, inmutables (no se modifican una vez desplegados) y les permite iniciarse en segundos o milisegundos. [Image comparing Containerized Network Functions (CNF) architecture with Virtualized Network Functions (VNF) architecture highlighting shared kernel vs. dedicated guest OS]</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Proporciona escalabilidad elástica de alto rendimiento y un despliegue bajo demanda. Esto es crucial para servicios de acceso remoto (por ejemplo, escalar automáticamente los gateways VPN o los puntos de presencia SASE según la carga máxima de usuarios remotos que necesitan conectarse en un momento dado).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección 7 -->
+                <section id="slicing" class="bg-white p-6 rounded-lg shadow-md mb-6">
+                    <h2 class="text-2xl font-bold text-primary mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">📶</span> Network Slicing en 5G
+                    </h2>
+                    <div class="space-y-4">
+                        <p>El Network Slicing es una de las promesas más transformadoras de la tecnología 5G para el teleproceso especializado y la infraestructura crítica.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+                            <h3 class="text-lg font-bold text-primary mb-2">Concepto Central: Redes Lógicas Virtuales Aisladas (Isolated Virtual Networks)</h3>
+                            <p><strong>Definición:</strong> Es la capacidad de tomar una única infraestructura de red física 5G (torres, backhaul, core) y dividirla en múltiples redes virtuales lógicas e independientes (los slices o rebanadas). Cada slice se provisiona con sus propios recursos de computación, storage y ancho de banda, y está optimizado con garantías de SLA (Acuerdo de Nivel de Servicio) para un caso de uso específico.</p>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h3 class="text-lg font-bold text-purple-700 mb-2">Tipos de Slices</h3>
+                            <p>Existen tres categorías principales:</p>
+                            <ul class="list-disc pl-6 mt-2 space-y-2">
+                                <li><strong>eMBB (enhanced Mobile Broadband):</strong> Para banda ancha móvil de alta velocidad (streaming 4K).</li>
+                                <li><strong>mMTC (massive Machine-Type Communications):</strong> Para grandes cantidades de dispositivos IoT de baja potencia.</li>
+                                <li><strong>URLLC (Ultra-Reliable Low-Latency Communications):</strong> Para aplicaciones críticas que requieren latencia sub-5ms y extrema fiabilidad.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                            <h3 class="text-lg font-bold text-green-700 mb-2">Valor Clave</h3>
+                            <p>Permite servicios de teleproceso críticos como la cirugía robótica remota o la automatización industrial remota al garantizar un slice URLLC de rendimiento garantizado. Este tráfico está completamente separado y no es afectado por el tráfico de banda ancha móvil general (eMBB), lo que lo hace ideal para misiones críticas.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-primary text-white py-4 text-center">
+        <p>Informe de Teleprocesos - Tecnologías Avanzadas de Interconexión</p>
+    </footer>
+
+    <script>
+        // Script para el desplazamiento suave al hacer clic en los enlaces del índice
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
